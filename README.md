@@ -6,28 +6,19 @@ A collection of write-ups and notes from Hack The Box labs.
 
 | Machine | Difficulty | Platform |
 |---|:---:|:---:|
-| Bedside | Medium | Linux |
 | [CCTV](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/CCTV.md) | Easy | Linux |
-| Checkpoint | Medium | Windows |
-| Cohort | Easy | Linux |
-| Connected | Easy | Linux |
-| DanglingTree | Medium | Windows |
-| DarkZeroReturns | Hard | Windows |
-| DevArea | Medium | Linux |
-| DevHub | Medium | Linux |
-| Enigma | Easy | Linux |
-| Helix | Medium | Linux |
-| Kobold | Easy | Linux |
-| MakeSense | Medium | Linux |
-| Nimbus | Hard | Linux |
-| Orion | Easy | Linux |
-| Overwatch | Medium | Windows |
-| Paperwork | Easy | Linux |
-| Reactor | Easy | Linux |
-| Silentium | Easy | Linux |
-| SmartHire | Medium | Linux |
-| VariaType | Medium | Linux |
-| TwoMillion | Easy | Linux |
+| [Checkpoint](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Checkpoint/checkpoint.md) | Medium | Windows |
+| [DevArea](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/DevArea/devarea.md) | Medium | Linux |
+| [DevHub](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/DevHub/devhub.md) | Medium | Linux |
+| [Helix](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Helix/helix.md) | Medium | Linux |
+| [Kobold](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Kobold/kobold.md) | Easy | Linux |
+| [Orion](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Orion/orion.md) | Easy | Linux |
+| [Overwatch](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Overwatch/overwatch.md) | Medium | Windows |
+| [Reactor](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Reactor/reactor.md) | Easy | Linux |
+| [Silentium](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/Silentium/silentium.md) | Easy | Linux |
+| [SmartHire](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/SmartHire/smarthire.md) | Medium | Linux |
+| [TwoMillion](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/TwoMillion/twomillion.md) | Easy | Linux |
+| [VariaType](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/VariaType/variatype.md) | Medium | Linux |
 
 ## Sherlocks
 
