@@ -5,7 +5,7 @@ A collection of write-ups and notes from Hack The Box labs.
 ## Boxes
 
 | Machine | Difficulty | Platform |
-|---|---:|---|
+|---|---|---|
 | Bedside | Medium | Linux |
 | CCTV | Easy | Linux |
 | Checkpoint | Medium | Windows |
