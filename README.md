@@ -2,6 +2,8 @@
 
 A collection of write-ups and notes from Hack The Box labs.
 
+Currently in the process of updating each walkthrough to make them easier to follow.
+
 ## Boxes
 
 | Machine | Difficulty | Platform |
