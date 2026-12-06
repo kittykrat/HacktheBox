@@ -1,6 +1,6 @@
 # CCTV
 
-<img width="100" height="443" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/cctvlogo.png" />
+<img width="100" height="443" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/cctvlogo.png" />
 
 ## Linux - Easy
 
@@ -19,7 +19,7 @@ IMAGE
 *[INSERT IMAGE HERE]*
 
 ```
-┌──(kali㉿kali)-[~/Boxes/CCTV]
+┌──(kali㉿kali)-[~/Walkthroughs/Boxes/CCTV]
 └─$ nmap -sC -sV 10.129.1.27                         
 Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-07 19:35 +0000
 Nmap scan report for cctv.htb (10.129.1.27)
@@ -46,7 +46,7 @@ We run this Nmap scan on our target IP to identify which UDP ports are open.
 The results from the scan:
 
 ```
-┌──(kali㉿kali)-[~/Boxes/CCTV]
+┌──(kali㉿kali)-[~/Walkthroughs/Boxes/CCTV]
 └─$ sudo nmap -sU --top-ports 100 -sV 10.129.1.27
 Starting Nmap 7.98 ( https://nmap.org ) at 2026-03-07 19:41 +0000
 Nmap scan report for cctv.htb (10.129.1.27)
@@ -72,14 +72,14 @@ We then add the target IP to /etc/hosts so that we may access it by hostname:
 
 Browsing to the website we find:
 
-<img width="500" height="443" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/1.png" />
+<img width="500" height="443" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/1.png" />
 
 We run ffuf to search for subdomains on the website:
 
 `ffuf -w /usr/share/seclists/Discovery/Web-Content/common.txt -u http://facts.htb/FUZZ -ac`
 
 ```
-┌──(kali㉿kali)-[~/Boxes/CCTV]
+┌──(kali㉿kali)-[~/Walkthroughs/Boxes/CCTV]
 └─$ ffuf -w /usr/share/seclists/Discovery/Web-Content/common.txt \
      -u http://cctv.htb/FUZZ \
      -ac                          
@@ -112,7 +112,7 @@ Not related to our search, we find a login page:
 
 `http://cctv.htb/zm/`
 
-<img width="500" height="439" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/2.png" />
+<img width="500" height="439" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/2.png" />
 
 Upon inspecting element we find:
 
@@ -124,7 +124,7 @@ Which references:
 
 Which returns:
 
-<img width="500" height="337" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/3.png" />
+<img width="500" height="337" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/3.png" />
 
 This reveals:
 
@@ -136,7 +136,7 @@ By absolute sheer luck we use the ZoneMinder default login of:
 
 The page displayed to us is:
 
-<img width="500" height="325" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/4.png" />
+<img width="500" height="325" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/4.png" />
 
 We take note of the version number `v1.37.63`
 
@@ -160,7 +160,7 @@ john --format=bcrypt hash.txt --wordlist=/usr/share/wordlists/rockyou.txt
 That gives us:
 
 ```
-┌──(kali㉿kali)-[~/Boxes/CCTV]
+┌──(kali㉿kali)-[~/Walkthroughs/Boxes/CCTV]
 └─$ john --format=bcrypt hash.txt --wordlist=/usr/share/wordlists/rockyou.txt
 Using default input encoding: UTF-8
 Loaded 1 password hash (bcrypt [Blowfish 32/64 X3])
@@ -184,7 +184,7 @@ We try an SSH connection:
 
 We enter our password and obtain user access:
 
-<img width="500" height="509" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/5.png" />
+<img width="500" height="509" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/5.png" />
 
 This shell did not contain the user.txt flag.
 
@@ -195,17 +195,17 @@ Since our ZoneMinder session could not run on the internet, we create a local te
 
 From this, we added the test-video.mp4 to our list of cameras that started generating events:
 
-<img width="500" height="311" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/6.png" />
+<img width="500" height="311" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/6.png" />
 
 We can now navigate to the filter section to use our prior exploit within the web app:
 
-<img width="500" height="310" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/7.png" />
+<img width="500" height="310" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/7.png" />
 
 Now executing this returns commands on our python listener we set up earlier.
 
 With this we are able to get a shell as www-data:
 
-<img width="500" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/8.png" />
+<img width="500" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/8.png" />
 
 From here:
 
@@ -236,14 +236,14 @@ Started netcat listener on Kali: `nc -lvnp 4444`
 
 Triggered event via motion control:
 
-<img width="500" height="315" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/9.png" />
+<img width="500" height="315" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/9.png" />
 
 
 `curl "http://127.0.0.1:7999/0/action/eventstart"`
 
 Received root shell on listener:
 
-<img width="500" height="482" alt="image" src="https://github.com/ty-bradley/HacktheBox/blob/main/Boxes/CCTV/images/10.png" />
+<img width="500" height="482" alt="image" src="https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/images/10.png" />
 
 Captured Flags
 

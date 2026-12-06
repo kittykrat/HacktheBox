@@ -24,10 +24,11 @@ A collection of write-ups and notes from Hack The Box labs.
 
 | Challenge | Category | Difficulty |
 |---|:---:|:---:|
-| Vantage | DFIR | Very Easy |
-| Telly | SOC | Very Easy |
-| Dream Job 2 | Threat Intelligence | Very Easy |
-| ShadowBait | DFIR | Easy |
+| [Vantage](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Sherlocks/Vantage/Vantage.md) | DFIR | Very Easy |
+| [ShadowBait ](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Sherlocks/ShadowBait/shadowbait.md)| DFIR | Easy |
+| [Telly](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Sherlocks/Telly/telly.md) | SOC | Very Easy |
+| [Dream Job 2](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Sherlocks/Dream%20Job-2/dreamjob-2.md) | Threat Intelligence | Very Easy |
+
 
 ## Links
 
