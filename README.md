@@ -5,7 +5,7 @@ A collection of write-ups and notes from Hack The Box labs.
 ## Boxes
 
 | Machine | Difficulty | Platform |
-|---|:---:|---|
+|---|:---:|:---:|
 | Bedside | Medium | Linux |
 | CCTV | Easy | Linux |
 | Checkpoint | Medium | Windows |
@@ -32,7 +32,7 @@ A collection of write-ups and notes from Hack The Box labs.
 ## Sherlocks
 
 | Challenge | Category | Difficulty |
-|---|---|---:|
+|---|:---:|:---:|
 | Vantage | DFIR | Very Easy |
 | Telly | SOC | Very Easy |
 | Dream Job 2 | Threat Intelligence | Very Easy |
