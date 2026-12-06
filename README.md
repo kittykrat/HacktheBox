@@ -7,7 +7,7 @@ A collection of write-ups and notes from Hack The Box labs.
 | Machine | Difficulty | Platform |
 |---|:---:|:---:|
 | Bedside | Medium | Linux |
-| CCTV | Easy | Linux |
+| [CCTV](https://github.com/kittykrat/HacktheBox/blob/main/Walkthroughs/Boxes/CCTV/CCTV.md) | Easy | Linux |
 | Checkpoint | Medium | Windows |
 | Cohort | Easy | Linux |
 | Connected | Easy | Linux |
